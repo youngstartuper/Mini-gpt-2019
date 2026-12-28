@@ -183,5 +183,3 @@ if __name__ == '__main__':
 
     context = torch.zeros((1, 1), dtype=torch.long, device=device)
     print(decode(model.generate(context, 1000)[0].tolist()))
-
-    torch.save(model.state_dict(), 'model_weights.pth')
