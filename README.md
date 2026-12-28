@@ -67,14 +67,12 @@ Becute that hear Christing induct:
 All did is brow but we s
 
 # Quick Start
+```python
 git clone https://github.com/youngstartuper/mini-gpt-from-scratch.git
-
 cd mini-gpt-from-scratch
-
 pip install torch
-
 python gpt.py
-
+```
 
 # Acknowledgments
 Architecture inspired by Andrej Karpathy's Neural Networks: Zero to Hero (Let's build GPT: from scratch) and the Attention Is All You Need paper.
